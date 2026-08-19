@@ -1,0 +1,371 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmad Zakky Al Fitra - Website Profil</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter untuk tipografi modern yang elegan -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Utama -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       HEADER / NAVBAR
+       Bisa dimodifikasi: Nama Website, Menu Navigasi (Contact, Download)
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container header-container">
+      <!-- Logo / Nama Website -->
+      <a href="#about" class="site-logo" data-editable="true">My Website</a>
+      
+      <!-- Navigasi -->
+      <nav class="nav-menu">
+        <a href="#contact-modal" class="nav-link" id="nav-contact-btn">Contact</a>
+        <a href="#" class="nav-link" id="nav-download-btn">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main>
+
+    <!-- =========================================================================
+         BAGIAN 1: TENTANG SAYA & PERKENALAN
+         Bisa dimodifikasi: Judul, Subjudul, Biodata Diri, Foto Profil
+         ========================================================================= -->
+    <section id="about" class="section hero-section">
+      <div class="container hero-container">
+        <!-- Judul Bagian Utama -->
+        <h1 class="main-title" data-editable="true">Tentang Saya</h1>
+
+        <div class="hero-grid">
+          <!-- Kolom Teks Perkenalan -->
+          <div class="hero-content">
+            <h2 class="sub-title" data-editable="true">Perkenalan</h2>
+            <p class="bio-text" data-editable="true">
+              Halo, nama saya Ahmad Zakky Al Fitra. Saya lahir di Boyolali pada tanggal 24 September 2009 dan saat ini berusia 16 tahun. Saya merupakan siswa kelas XI di jurusan Rekayasa Perangkat Lunak (RPL). Melalui jurusan ini, saya sedang aktif mendalami dunia teknologi, khususnya dalam pengembangan perangkat lunak, pemrograman, dan logika komputer untuk mematangkan keterampilan saya di bidang IT.
+            </p>
+          </div>
+
+          <!-- Kolom Foto Profil -->
+          <div class="hero-image-wrapper">
+            <div class="profile-photo-container">
+              <!-- Foto formal siswa dengan background merah (Bisa diganti di folder assets/profile.png) -->
+              <img src="assets/profile.png" alt="Foto Ahmad Zakky Al Fitra" class="profile-photo" id="profile-img">
+              <label for="upload-profile-input" class="change-photo-badge" title="Klik untuk ganti foto">
+                📷 Ganti Foto
+              </label>
+              <input type="file" id="upload-profile-input" accept="image/*" style="display: none;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         BAGIAN 2: MINAT DAN HOBI
+         Bisa dimodifikasi: Judul, Deskripsi, 3 Kartu Foto Hobi
+         ========================================================================= -->
+    <section id="hobbies" class="section hobbies-section">
+      <div class="container">
+        <!-- Judul & Deskripsi Minat dan Hobi -->
+        <h2 class="section-title" data-editable="true">Minat dan Hobi</h2>
+        <p class="section-desc" data-editable="true">
+          Saya berminat menjadi AI Engineer untuk mengembangkan kecerdasan buatan. Hobi saya adalah aktif di Pramuka untuk melatih kepemimpinan, serta bermain game competitive untuk mengasah strategi dan kerja sama tim.
+        </p>
+
+        <!-- Galeri 3 Kartu Gambar -->
+        <div class="hobbies-grid">
+          <!-- Kartu 1: AI Engineer -->
+          <div class="hobby-card">
+            <div class="hobby-image-wrapper">
+              <img src="assets/hobby-ai.png" alt="Minat AI Engineer" class="hobby-img" id="hobby-img-1">
+              <label for="upload-hobby-1" class="change-photo-badge">📷 Ganti</label>
+              <input type="file" id="upload-hobby-1" accept="image/*" style="display:none;">
+            </div>
+          </div>
+
+          <!-- Kartu 2: Competitive Gaming -->
+          <div class="hobby-card">
+            <div class="hobby-image-wrapper">
+              <img src="assets/hobby-gaming.png" alt="Hobi Competitive Gaming" class="hobby-img" id="hobby-img-2">
+              <label for="upload-hobby-2" class="change-photo-badge">📷 Ganti</label>
+              <input type="file" id="upload-hobby-2" accept="image/*" style="display:none;">
+            </div>
+          </div>
+
+          <!-- Kartu 3: Pramuka / Scouting -->
+          <div class="hobby-card">
+            <div class="hobby-image-wrapper">
+              <img src="assets/hobby-pramuka.png" alt="Hobi Pramuka" class="hobby-img" id="hobby-img-3">
+              <label for="upload-hobby-3" class="change-photo-badge">📷 Ganti</label>
+              <input type="file" id="upload-hobby-3" accept="image/*" style="display:none;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         BAGIAN 3: JADWAL SEHARI-HARI
+         Bisa dimodifikasi: Judul, Baris Jam, Aktivitas Hari
+         ========================================================================= -->
+    <section id="schedule" class="section schedule-section">
+      <div class="container">
+        <h2 class="section-title" data-editable="true">Jadwal Sehari-hari</h2>
+
+        <!-- Tabel Jadwal Bergaris Rapi -->
+        <div class="table-wrapper">
+          <table class="schedule-table" id="schedule-table">
+            <thead>
+              <tr>
+                <th class="col-jam" data-editable="true">Jam</th>
+                <th class="col-hari" data-editable="true">Senin - Jumat</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-jam" data-editable="true">5.00 - 6.20</td>
+                <td class="col-hari" data-editable="true">Bangun, sarapan, mandi, Sholat</td>
+              </tr>
+              <tr>
+                <td class="col-jam" data-editable="true">6.20 - 6.35</td>
+                <td class="col-hari" data-editable="true">Berangkat Kesekolah</td>
+              </tr>
+              <tr>
+                <td class="col-jam" data-editable="true">6.35 - 15.10</td>
+                <td class="col-hari" data-editable="true">Kegiatan Sekolah</td>
+              </tr>
+              <tr>
+                <td class="col-jam" data-editable="true">15.10 - 15.25</td>
+                <td class="col-hari" data-editable="true">Berjalanan Pulang</td>
+              </tr>
+              <tr>
+                <td class="col-jam" data-editable="true">15.25 - 18.20</td>
+                <td class="col-hari" data-editable="true">Isoma dan Free time</td>
+              </tr>
+              <tr>
+                <td class="col-jam" data-editable="true">18.20 - 22.00</td>
+                <td class="col-hari" data-editable="true">Sholat, Mengerjakan Tugas / Free time</td>
+              </tr>
+              <tr>
+                <td class="col-jam" data-editable="true">22.00 - 5.00</td>
+                <td class="col-hari" data-editable="true">Tidur</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         BAGIAN 4: TUGAS - TUGAS YANG TELAH DIKERJAKAN
+         Bisa dimodifikasi: Judul, Mata Pelajaran, Ikon Geometris, Deskripsi Tugas
+         ========================================================================= -->
+    <section id="tasks" class="section tasks-section">
+      <div class="container tasks-container">
+        <!-- Kolom Kiri: Judul Besar -->
+        <div class="tasks-header">
+          <h2 class="tasks-main-title" data-editable="true">
+            Tugas - tugas yang telah Aku Kerjakan di Semerter 3
+          </h2>
+        </div>
+
+        <!-- Kolom Kanan: Daftar Kartu Tugas -->
+        <div class="tasks-list" id="tasks-list">
+          <!-- Kartu Tugas 1: Matematika (Icon Lingkaran ●) -->
+          <div class="task-card">
+            <div class="task-card-header">
+              <span class="task-icon icon-circle">●</span>
+              <h3 class="task-subject" data-editable="true">Matematika</h3>
+            </div>
+            <p class="task-description" data-editable="true">
+              Mempelajari tentang sudut sudut istemewa dan mengerjakan tugas berkaitan dengan itu.
+            </p>
+          </div>
+
+          <!-- Kartu Tugas 2: Bahasa Indonesia (Icon Belah Ketupat ◆) -->
+          <div class="task-card">
+            <div class="task-card-header">
+              <span class="task-icon icon-diamond">◆</span>
+              <h3 class="task-subject" data-editable="true">Bahasa Indonesia</h3>
+            </div>
+            <p class="task-description" data-editable="true">
+              Mempelajari tentang Teks Argumentasi seperti pengertian struktur dan kalimat fakta dan opini. Juga mengerjakan beberapa latihan soal
+            </p>
+          </div>
+
+          <!-- Kartu Tugas 3: Bahasa Jerman (Icon Segitiga ▲) -->
+          <div class="task-card">
+            <div class="task-card-header">
+              <span class="task-icon icon-triangle">▲</span>
+              <h3 class="task-subject" data-editable="true">Bahasa Jerman</h3>
+            </div>
+            <p class="task-description" data-editable="true">
+              Mempelajari cara memperkenalkan diri menggunakan bahasa jerman dan menanyakan identitas orang lain
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Garis Pembatas Halus -->
+  <div class="container">
+    <hr class="site-divider">
+  </div>
+
+  <!-- =========================================================================
+       BAGIAN 5: FOOTER
+       Bisa dimodifikasi: Brand, Quote, Ikon Sosial Media, Link Kolom Navigasi
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <!-- Sisi Kiri: Brand, Kutipan, & Media Sosial -->
+      <div class="footer-left">
+        <h3 class="footer-brand" data-editable="true">My Webstite</h3>
+        <p class="footer-quote" data-editable="true">
+          Yesterday is a memory, tomorrow is a mystery, and today is a gift.
+        </p>
+
+        <!-- Ikon Sosial Media (Instagram, LinkedIn, X / Twitter) -->
+        <div class="social-links">
+          <!-- Instagram -->
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+            </svg>
+          </a>
+
+          <!-- X (Twitter) -->
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="X Twitter">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Sisi Kanan: 3 Kolom Navigasi Footer -->
+      <div class="footer-columns">
+        <!-- Kolom Features -->
+        <div class="footer-col">
+          <h4 class="footer-col-title" data-editable="true">Features</h4>
+          <ul class="footer-list">
+            <li><a href="#" data-editable="true">Core features</a></li>
+            <li><a href="#" data-editable="true">Pro experience</a></li>
+            <li><a href="#" data-editable="true">Integrations</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom Learn more -->
+        <div class="footer-col">
+          <h4 class="footer-col-title" data-editable="true">Learn more</h4>
+          <ul class="footer-list">
+            <li><a href="#" data-editable="true">Blog</a></li>
+            <li><a href="#" data-editable="true">Case studies</a></li>
+            <li><a href="#" data-editable="true">Customer stories</a></li>
+            <li><a href="#" data-editable="true">Best practices</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom Support -->
+        <div class="footer-col">
+          <h4 class="footer-col-title" data-editable="true">Support</h4>
+          <ul class="footer-list">
+            <li><a href="#contact-modal" data-editable="true">Contact</a></li>
+            <li><a href="#" data-editable="true">Support</a></li>
+            <li><a href="#" data-editable="true">Legal</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODAL KONTAK (Interaktif)
+       ========================================================================= -->
+  <div id="contact-modal" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close-btn">&times;</button>
+      <h3 class="modal-title">Hubungi Saya</h3>
+      <p class="modal-subtitle">Kirim pesan langsung ke Ahmad Zakky Al Fitra</p>
+      
+      <form id="contact-form" class="contact-form">
+        <div class="form-group">
+          <label for="contact-name">Nama Anda</label>
+          <input type="text" id="contact-name" placeholder="Masukkan nama Anda" required>
+        </div>
+        <div class="form-group">
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" placeholder="nama@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="contact-message">Pesan</label>
+          <textarea id="contact-message" rows="4" placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Kirim Pesan</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       FLOATING CUSTOMIZER / LIVE EDITOR TOOLBAR
+       Fitur spesial agar pengguna bisa mengedit website langsung dengan 1 klik!
+       ========================================================================= -->
+  <div class="customizer-toolbar" id="customizer-toolbar">
+    <div class="customizer-header">
+      <span class="customizer-badge">🛠️ Mode Kustomisasi</span>
+      <button id="toggle-editor-btn" class="toolbar-btn primary-btn">
+        <span id="editor-btn-icon">✏️</span> <span id="editor-btn-text">Aktifkan Edit Langsung</span>
+      </button>
+    </div>
+
+    <!-- Panel Pengaturan Saat Edit Aktif -->
+    <div class="customizer-panel" id="customizer-panel" style="display: none;">
+      <div class="panel-section">
+        <label class="panel-label">🎨 Tema Warna Utama:</label>
+        <div class="color-presets">
+          <button class="color-btn" style="background: #5E262C;" data-color="#5E262C" data-header="#561C24" title="Tema Asli (Maroon)"></button>
+          <button class="color-btn" style="background: #1e3a5f;" data-color="#1e3a5f" data-header="#152b47" title="Navy Blue"></button>
+          <button class="color-btn" style="background: #1f3b2b;" data-color="#1f3b2b" data-header="#172e21" title="Forest Green"></button>
+          <button class="color-btn" style="background: #2b233a;" data-color="#2b233a" data-header="#201a2c" title="Deep Purple"></button>
+          <button class="color-btn" style="background: #1f2328;" data-color="#1f2328" data-header="#15181b" title="Dark Slate"></button>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <label class="panel-label">⚡ Tindakan Cepat:</label>
+        <div class="action-buttons">
+          <button id="add-schedule-row-btn" class="toolbar-btn small-btn">➕ Tambah Baris Jadwal</button>
+          <button id="add-task-card-btn" class="toolbar-btn small-btn">➕ Tambah Kartu Tugas</button>
+          <button id="export-html-btn" class="toolbar-btn save-btn">💾 Simpan / Download HTML</button>
+        </div>
+      </div>
+      
+      <p class="edit-help-tip">
+        💡 <strong>Petunjuk:</strong> Saat mode edit aktif, klik teks mana saja di layar untuk langsung mengetik dan mengubah isinya!
+      </p>
+    </div>
+  </div>
+
+  <!-- JavaScript Utama -->
+  <script src="script.js"></script>
+</body>
+</html>
